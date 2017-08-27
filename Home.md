@@ -1,6 +1,6 @@
 Welcome to the Box-Shooter-Unity-3D wiki!
 
-Box shooter is a traditional First Person Shooter game created as a part of Introduction to Game Development organized by Michigan State university via Coursera. 
+Box shooter is a traditional First Person Shooter game created with Unity objects and particle system effects alone. 
 
 The idea of game is simply to shoot green boxes for time and points, with bonus boxes to add more time and enemy boxes which lead to a loss in time.
 
